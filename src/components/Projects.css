@@ -1,0 +1,321 @@
+
+/* =========================================
+   1. PROJECTS SECTION
+========================================= */
+
+.projects {
+  position: relative;
+  padding: 120px 7%;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(124, 58, 237, 0.09),
+      transparent 45%
+    ),
+    #080f1d;
+}
+
+.projects-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   2. PROJECTS HEADING
+========================================= */
+
+.projects-heading {
+  max-width: 700px;
+  margin-bottom: 65px;
+}
+
+.projects-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #38bdf8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.projects-label span {
+  width: 28px;
+  height: 1px;
+  background: #38bdf8;
+}
+
+.projects-heading h2 {
+  margin-top: 22px;
+  color: #f8fafc;
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.projects-heading h2 span {
+  color: #38bdf8;
+}
+
+.projects-heading p {
+  max-width: 570px;
+  margin-top: 20px;
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   3. PROJECT GRID
+========================================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* =========================================
+   4. PROJECT CARD
+========================================= */
+
+.project-card {
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 15px;
+  background: rgba(15, 23, 42, 0.75);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-9px);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================
+   5. PROJECT VISUAL
+========================================= */
+
+.project-visual {
+  position: relative;
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(56, 189, 248, 0.2),
+      transparent 65%
+    ),
+    #111d32;
+}
+
+.project-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+  background-size: 25px 25px;
+}
+
+.project-visual-label,
+.project-visual-number,
+.project-visual-caption {
+  position: absolute;
+  z-index: 1;
+  color: #94a3b8;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.project-visual-label {
+  top: 20px;
+  left: 20px;
+}
+
+.project-visual-number {
+  top: 20px;
+  right: 20px;
+}
+
+.project-visual-caption {
+  bottom: 18px;
+  left: 20px;
+}
+
+.project-visual-center {
+  position: relative;
+  z-index: 1;
+  color: #7dd3fc;
+  font-size: 54px;
+  font-weight: 800;
+  text-shadow: 0 0 30px rgba(56, 189, 248, 0.5);
+}
+
+.project-visual-center > span > span {
+  color: #a78bfa;
+}
+
+.analytics-bars {
+  height: 100px;
+  display: flex;
+  align-items: end;
+  gap: 9px;
+}
+
+.analytics-bars i {
+  display: block;
+  width: 15px;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(#38bdf8, #6366f1);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.2);
+}
+
+.analytics-bars i:nth-child(1) {
+  height: 35%;
+}
+
+.analytics-bars i:nth-child(2) {
+  height: 60%;
+}
+
+.analytics-bars i:nth-child(3) {
+  height: 45%;
+}
+
+.analytics-bars i:nth-child(4) {
+  height: 85%;
+}
+
+.analytics-bars i:nth-child(5) {
+  height: 100%;
+}
+
+.app-symbol {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(56, 189, 248, 0.6);
+  border-radius: 22px;
+  background: rgba(56, 189, 248, 0.12);
+  box-shadow: 0 0 35px rgba(56, 189, 248, 0.2);
+}
+
+/* =========================================
+   6. PROJECT CONTENT
+========================================= */
+
+.project-content {
+  padding: 25px;
+}
+
+.project-category {
+  color: #38bdf8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.project-content h3 {
+  margin-top: 12px;
+  color: #f8fafc;
+  font-size: 21px;
+}
+
+.project-content p {
+  margin-top: 12px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   7. TECHNOLOGY TAGS
+========================================= */
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.project-technologies span {
+  padding: 7px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 5px;
+  background: rgba(148, 163, 184, 0.06);
+  color: #cbd5e1;
+  font-size: 10px;
+}
+
+/* =========================================
+   8. PROJECTS FOOTER
+========================================= */
+
+.projects-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 55px;
+  color: #64748b;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .projects {
+    padding: 85px 6%;
+  }
+
+  .projects-heading {
+    margin-bottom: 40px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    min-height: 210px;
+  }
+
+  .projects-footer {
+    flex-wrap: wrap;
+    font-size: 8px;
+    gap: 9px;
+  }
+}
+
+/* =========================================
+   10. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card {
+    transition: none;
+  }
+}

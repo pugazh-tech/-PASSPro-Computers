@@ -1,0 +1,422 @@
+
+/* =========================================
+   PASSPRO COMPUTERS - SOLUTIONS PAGE
+   Premium Navy & Orange Design
+========================================= */
+
+.solutions-page,
+.solutions-page * {
+  box-sizing: border-box;
+}
+
+.solutions-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-bottom: 90px;
+  overflow: hidden;
+
+  background: #0b1228;
+  color: #ffffff;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.solutions-hero {
+  position: relative;
+  padding: 100px 8% 85px;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(241, 90, 54, 0.16),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #111b46, #0b1228 75%);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.solutions-eyebrow {
+  display: inline-block;
+  margin: 0 0 22px;
+
+  color: #ff805c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.6;
+}
+
+.solutions-hero h1 {
+  max-width: 900px;
+  margin: 0;
+
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 68px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -1.8px;
+}
+
+.solutions-hero h1 span {
+  display: inline-block;
+  margin-top: 5px;
+  color: #ff704d;
+}
+
+.solutions-intro {
+  max-width: 680px;
+  margin: 25px 0 0;
+
+  color: #c0cbe0;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   GRID SECTION
+========================================= */
+
+.solutions-grid-section {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 75px 8% 30px;
+}
+
+.solutions-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+
+  margin-bottom: 38px;
+}
+
+.solutions-section-heading > div {
+  flex: 1;
+}
+
+.solutions-section-heading .solutions-eyebrow {
+  margin-bottom: 12px;
+}
+
+.solutions-section-heading h2 {
+  margin: 0;
+
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.solutions-section-heading > p {
+  flex: 0 1 390px;
+  margin: 0;
+
+  color: #aebbd2;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SOLUTIONS GRID
+========================================= */
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+
+  width: 100%;
+  align-items: stretch;
+}
+
+/* =========================================
+   SOLUTION CARD
+========================================= */
+
+.solution-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  min-height: 310px;
+  padding: 30px;
+
+  overflow: hidden;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  background: linear-gradient(
+    145deg,
+    #192746,
+    #111d38
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.14);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.solution-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 3px;
+
+  background: #ff704d;
+  transition: width 0.3s ease;
+}
+
+.solution-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(255, 112, 77, 0.7);
+
+  background: linear-gradient(
+    145deg,
+    #202f52,
+    #14213e
+  );
+
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+.solution-card:hover::before {
+  width: 100%;
+}
+
+/* Card top */
+
+.solution-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.solution-number {
+  color: #98a8c5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.5;
+}
+
+.solution-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  color: #ff805c;
+  font-size: 23px;
+  font-weight: 700;
+
+  background: rgba(241, 90, 54, 0.1);
+  border: 1px solid rgba(241, 90, 54, 0.35);
+  border-radius: 12px;
+}
+
+/* Card title */
+
+.solution-card h3 {
+  margin: 0 0 15px;
+
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* Card description */
+
+.solution-card > p {
+  margin: 0 0 25px;
+
+  color: #b9c5dc;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+
+  overflow-wrap: break-word;
+}
+
+/* Explore link */
+
+.solution-card-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  margin-top: auto;
+  padding-top: 17px;
+
+  color: #ff805c;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.solution-card-link span:last-child {
+  font-size: 21px;
+  transition: transform 0.3s ease;
+}
+
+.solution-card:hover .solution-card-link span:last-child {
+  transform: translate(4px, -4px);
+}
+
+/* Keyboard accessibility */
+
+.solution-card:focus-visible {
+  outline: 3px solid #ff805c;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .solutions-grid-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .solutions-hero {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .solutions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .solution-card {
+    min-height: 300px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .solutions-page {
+    padding-bottom: 55px;
+  }
+
+  .solutions-hero {
+    padding: 70px 6% 55px;
+  }
+
+  .solutions-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .solutions-hero h1 {
+    font-size: clamp(34px, 9vw, 46px);
+    letter-spacing: -1px;
+  }
+
+  .solutions-intro {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .solutions-grid-section {
+    padding: 55px 6% 20px;
+  }
+
+  .solutions-section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 28px;
+  }
+
+  .solutions-section-heading > p {
+    flex: auto;
+    max-width: 100%;
+  }
+
+  .solutions-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .solutions-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .solution-card {
+    min-height: 270px;
+    padding: 24px;
+  }
+
+  .solution-card-top {
+    margin-bottom: 25px;
+  }
+
+  .solution-card h3 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .solutions-hero h1 {
+    font-size: 31px;
+  }
+
+  .solution-card {
+    padding: 20px;
+  }
+
+  .solution-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .solution-card,
+  .solution-card::before,
+  .solution-card-link span:last-child {
+    transition: none;
+  }
+}

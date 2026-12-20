@@ -1,0 +1,105 @@
+
+/* =====================================
+   PASSPRO COMPUTERS - GLOBAL THEME
+===================================== */
+
+:root {
+  /* Brand colours */
+  --brand-navy: #111B46;
+  --brand-orange: #F15A36;
+  --brand-green: #003D2D;
+
+  /* Website backgrounds */
+  --bg-primary: #0B1228;
+  --bg-secondary: #111B35;
+  --bg-card: #17233F;
+
+  /* Text colours */
+  --text-primary: #FFFFFF;
+  --text-secondary: #B8C1D6;
+
+  /* Other styles */
+  --border-color: rgba(255, 255, 255, 0.12);
+  --accent: var(--brand-orange);
+  --accent-bg: rgba(241, 90, 54, 0.12);
+
+  --gradient-brand: linear-gradient(
+    135deg,
+    #F15A36,
+    #FF8756
+  );
+
+  --shadow-brand: 0 8px 30px rgba(241, 90, 54, 0.18);
+
+  --sans: Arial, Helvetica, sans-serif;
+  --heading: Arial, Helvetica, sans-serif;
+}
+
+/* Basic browser reset */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* React root */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  text-align: left;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--heading);
+}
+
+/* Links */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Form elements */
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Text selection */
+
+::selection {
+  background: var(--brand-orange);
+  color: white;
+}

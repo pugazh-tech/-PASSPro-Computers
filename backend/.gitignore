@@ -1,0 +1,12 @@
+# Environment files
+.env
+backend/.env
+
+# Python virtual environment
+backend-env/
+__pycache__/
+*.pyc
+
+# React dependencies and build files
+node_modules/
+dist/

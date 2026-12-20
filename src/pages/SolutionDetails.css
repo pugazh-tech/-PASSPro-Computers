@@ -1,0 +1,1716 @@
+
+/* ==========================================
+   PASSPro COMPUTERS
+   PREMIUM SOLUTION DETAILS DESIGN
+========================================== */
+
+:root {
+  --passpro-navy: #111B46;
+  --passpro-dark: #080F27;
+  --passpro-blue: #202E60;
+  --passpro-orange: #F15A36;
+  --passpro-orange-light: #FF805C;
+  --passpro-white: #FFFFFF;
+  --passpro-light: #F5F7FC;
+  --passpro-text: #17213C;
+  --passpro-muted: #69738B;
+  --passpro-border: #E6E9F1;
+}
+
+/* ==========================================
+   GLOBAL SOLUTION STYLES
+========================================== */
+
+.solution-details-page {
+  width: 100%;
+  overflow: hidden;
+  background: var(--passpro-white);
+  color: var(--passpro-text);
+}
+
+.solution-details-page *,
+.solution-not-found * {
+  box-sizing: border-box;
+}
+
+.solution-container {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.solution-details-page a {
+  text-decoration: none;
+}
+
+.solution-details-page button,
+.solution-details-page a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ==========================================
+   BREADCRUMB
+========================================== */
+
+.solution-breadcrumb {
+  padding: 18px 0;
+  background: #F7F8FC;
+  border-bottom: 1px solid var(--passpro-border);
+}
+
+.solution-breadcrumb .solution-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.solution-breadcrumb a {
+  color: var(--passpro-muted);
+  transition: color 0.3s ease;
+}
+
+.solution-breadcrumb a:hover {
+  color: var(--passpro-orange);
+}
+
+.solution-breadcrumb > div > span {
+  color: #A1A8B7;
+}
+
+.solution-breadcrumb .solution-breadcrumb-current {
+  color: var(--passpro-navy);
+  font-weight: 700;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.solution-hero {
+  position: relative;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background: var(--passpro-dark);
+  isolation: isolate;
+}
+
+.solution-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  animation: solutionHeroZoom 12s ease-in-out infinite alternate;
+}
+
+.solution-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 15, 39, 0.97) 0%,
+      rgba(17, 27, 70, 0.90) 48%,
+      rgba(17, 27, 70, 0.40) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 15, 39, 0.65),
+      transparent 45%
+    );
+}
+
+.solution-hero-content {
+  max-width: 790px;
+  padding: 105px 0 125px;
+  animation: solutionFadeUp 0.9s ease both;
+}
+
+.solution-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  padding: 10px 17px;
+  color: var(--passpro-white);
+  background: rgba(241, 90, 54, 0.16);
+  border: 1px solid rgba(241, 90, 54, 0.55);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.solution-hero-content h1 {
+  max-width: 850px;
+  margin: 0 0 18px;
+  color: var(--passpro-white);
+  font-size: clamp(38px, 5.5vw, 66px);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.solution-hero-content h2 {
+  margin: 0 0 22px;
+  color: var(--passpro-orange-light);
+  font-size: clamp(19px, 2.4vw, 27px);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.solution-hero-content > p {
+  max-width: 720px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.solution-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.solution-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 54px;
+  padding: 0 25px;
+  color: var(--passpro-white);
+  background: var(--passpro-orange);
+  border: 1px solid var(--passpro-orange);
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.solution-cta-button span {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.solution-cta-button:hover {
+  background: var(--passpro-orange-light);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(241, 90, 54, 0.28);
+}
+
+.solution-cta-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+.solution-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0 25px;
+  color: var(--passpro-white);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.solution-secondary-button:hover {
+  color: var(--passpro-navy);
+  background: var(--passpro-white);
+  border-color: var(--passpro-white);
+  transform: translateY(-4px);
+}
+
+/* ==========================================
+   HERO BOTTOM LABEL
+========================================== */
+
+.solution-hero-bottom {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px max(24px, calc((100% - 1200px) / 2));
+  color: rgba(255, 255, 255, 0.75);
+  background: rgba(8, 15, 39, 0.65);
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* ==========================================
+   COMMON FEATURES
+========================================== */
+
+.solution-features {
+  position: relative;
+  z-index: 2;
+  padding: 35px 0;
+  background: var(--passpro-white);
+  border-bottom: 1px solid var(--passpro-border);
+}
+
+.solution-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.solution-feature-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 85px;
+  padding: 17px;
+  background: var(--passpro-white);
+  border: 1px solid var(--passpro-border);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.solution-feature-card:hover {
+  border-color: var(--passpro-orange);
+  box-shadow: 0 12px 30px rgba(17, 27, 70, 0.08);
+  transform: translateY(-5px);
+}
+
+.solution-feature-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  color: var(--passpro-orange);
+  background: rgba(241, 90, 54, 0.10);
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.solution-feature-card h3 {
+  margin: 0;
+  color: var(--passpro-navy);
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.solution-section-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.solution-section-heading > span,
+.solution-cta-content > span {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--passpro-orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.solution-section-heading h2 {
+  margin: 0;
+  color: var(--passpro-navy);
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.solution-section-heading > p {
+  margin: 17px 0 0;
+  color: var(--passpro-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   WHY CHOOSE PASSPro
+========================================== */
+
+.solution-why {
+  padding: 100px 0;
+  background: var(--passpro-light);
+}
+
+.solution-why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.solution-why-card {
+  display: flex;
+  gap: 25px;
+  min-height: 150px;
+  padding: 30px;
+  background: var(--passpro-white);
+  border: 1px solid var(--passpro-border);
+  border-radius: 9px;
+  transition: all 0.35s ease;
+}
+
+.solution-why-card:hover {
+  border-color: var(--passpro-orange);
+  box-shadow: 0 15px 35px rgba(17, 27, 70, 0.09);
+  transform: translateY(-6px);
+}
+
+.solution-card-number {
+  color: rgba(241, 90, 54, 0.28);
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.solution-why-card-content {
+  flex: 1;
+}
+
+.solution-why-line {
+  display: block;
+  width: 38px;
+  height: 3px;
+  margin-bottom: 18px;
+  background: var(--passpro-orange);
+  border-radius: 5px;
+}
+
+.solution-why-card p {
+  margin: 0;
+  color: var(--passpro-text);
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+/* ==========================================
+   OUR SERVICES
+========================================== */
+
+.solution-services {
+  padding: 105px 0;
+  background: var(--passpro-white);
+}
+
+.solution-service-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.solution-service-group-heading {
+  margin-bottom: 25px;
+}
+
+.solution-service-group-heading > span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--passpro-orange);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.solution-service-group-heading h3 {
+  margin: 0;
+  color: var(--passpro-navy);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.solution-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.solution-service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 25px;
+  overflow: hidden;
+  background: var(--passpro-light);
+  border: 1px solid var(--passpro-border);
+  border-radius: 9px;
+  transition: all 0.35s ease;
+}
+
+.solution-service-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--passpro-orange);
+  content: "";
+  transition: width 0.35s ease;
+}
+
+.solution-service-card:hover {
+  background: var(--passpro-white);
+  border-color: rgba(241, 90, 54, 0.5);
+  box-shadow: 0 15px 35px rgba(17, 27, 70, 0.09);
+  transform: translateY(-7px);
+}
+
+.solution-service-card:hover::before {
+  width: 100%;
+}
+
+.solution-service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.solution-service-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  color: var(--passpro-orange);
+  background: rgba(241, 90, 54, 0.10);
+  border-radius: 8px;
+  font-size: 22px;
+}
+
+.solution-service-index {
+  color: #A6AEC0;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.solution-service-card p {
+  margin: 0;
+  padding-right: 15px;
+  color: var(--passpro-navy);
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 700;
+}
+
+.solution-service-arrow {
+  align-self: flex-end;
+  margin-top: auto;
+  padding-top: 15px;
+  color: var(--passpro-orange);
+  font-size: 19px;
+  transition: transform 0.3s ease;
+}
+
+.solution-service-card:hover .solution-service-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* ==========================================
+   BUSINESS BENEFITS
+========================================== */
+
+.solution-benefits {
+  padding: 100px 0;
+  background: var(--passpro-navy);
+}
+
+.solution-benefits .solution-section-heading h2 {
+  color: var(--passpro-white);
+}
+
+.solution-benefits .solution-section-heading > p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.solution-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.solution-benefit-card {
+  position: relative;
+  min-height: 175px;
+  padding: 27px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9px;
+  transition: all 0.35s ease;
+}
+
+.solution-benefit-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--passpro-orange);
+  transform: translateY(-6px);
+}
+
+.solution-benefit-number {
+  display: block;
+  margin-bottom: 18px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.solution-benefit-check {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 17px;
+  color: var(--passpro-white);
+  background: var(--passpro-orange);
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.solution-benefit-card h3 {
+  margin: 0;
+  color: var(--passpro-white);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   SUCCESS STORIES
+========================================== */
+
+.solution-case-studies {
+  padding: 100px 0;
+  background: var(--passpro-light);
+}
+
+.solution-case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.solution-case-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 30px;
+  background: var(--passpro-white);
+  border: 1px solid var(--passpro-border);
+  border-radius: 9px;
+  transition: all 0.35s ease;
+}
+
+.solution-case-card:hover {
+  border-color: var(--passpro-orange);
+  box-shadow: 0 15px 35px rgba(17, 27, 70, 0.08);
+  transform: translateY(-6px);
+}
+
+.solution-case-number {
+  color: var(--passpro-orange);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.solution-case-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin: 25px 0 15px;
+  color: var(--passpro-white);
+  background: var(--passpro-navy);
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.solution-case-card p {
+  margin: 0 0 25px;
+  color: var(--passpro-text);
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.solution-case-line {
+  display: block;
+  width: 45px;
+  height: 3px;
+  margin-top: auto;
+  background: var(--passpro-orange);
+  border-radius: 5px;
+}
+
+/* ==========================================
+   FINAL CONTACT CTA
+========================================== */
+
+.solution-final-cta {
+  position: relative;
+  padding: 100px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(241, 90, 54, 0.18),
+      transparent 30%
+    ),
+    linear-gradient(
+      120deg,
+      var(--passpro-dark),
+      var(--passpro-navy),
+      #202E60
+    );
+}
+
+.solution-final-cta::before {
+  position: absolute;
+  top: -130px;
+  right: -100px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  content: "";
+}
+
+.solution-final-cta::after {
+  position: absolute;
+  top: -70px;
+  right: -40px;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  content: "";
+}
+
+.solution-cta-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.solution-cta-content > span {
+  color: var(--passpro-orange-light);
+}
+
+.solution-cta-content h2 {
+  margin: 0 0 20px;
+  color: var(--passpro-white);
+  font-size: clamp(32px, 4.5vw, 48px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.solution-cta-content p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ==========================================
+   PREVIOUS / NEXT NAVIGATION
+========================================== */
+
+.solution-navigation {
+  padding: 35px 0;
+  background: var(--passpro-white);
+  border-top: 1px solid var(--passpro-border);
+}
+
+.solution-navigation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.solution-navigation-card {
+  display: block;
+  padding: 25px;
+  background: var(--passpro-light);
+  border: 1px solid var(--passpro-border);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.solution-navigation-card:hover {
+  border-color: var(--passpro-orange);
+  background: var(--passpro-white);
+  box-shadow: 0 10px 25px rgba(17, 27, 70, 0.07);
+}
+
+.solution-navigation-card > span {
+  color: var(--passpro-orange);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.solution-navigation-card h3 {
+  margin: 12px 0 0;
+  color: var(--passpro-navy);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.solution-navigation-next {
+  text-align: right;
+}
+
+/* ==========================================
+   NOT FOUND PAGE
+========================================== */
+
+.solution-not-found {
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+  padding: 80px 0;
+  background: var(--passpro-light);
+  text-align: center;
+}
+
+.solution-eyebrow {
+  color: var(--passpro-orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.solution-not-found h1 {
+  margin: 20px 0;
+  color: var(--passpro-navy);
+  font-size: clamp(35px, 5vw, 55px);
+}
+
+.solution-not-found p {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  color: var(--passpro-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes solutionFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes solutionHeroZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.06);
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+  .solution-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .solution-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .solution-benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .solution-case-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .solution-hero {
+    min-height: 570px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .solution-container {
+    width: min(100% - 36px, 600px);
+  }
+
+  .solution-hero {
+    min-height: 620px;
+  }
+
+  .solution-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(8, 15, 39, 0.95),
+        rgba(17, 27, 70, 0.80)
+      );
+  }
+
+  .solution-hero-content {
+    padding: 85px 0 110px;
+  }
+
+  .solution-hero-content h1 {
+    font-size: clamp(34px, 8vw, 48px);
+    letter-spacing: -1px;
+  }
+
+  .solution-hero-content h2 {
+    font-size: 20px;
+  }
+
+  .solution-hero-content > p {
+    font-size: 14px;
+  }
+
+  .solution-hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px 18px;
+    font-size: 9px;
+  }
+
+  .solution-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .solution-hero-actions a {
+    width: 100%;
+  }
+
+  .solution-features,
+  .solution-why,
+  .solution-services,
+  .solution-benefits,
+  .solution-case-studies,
+  .solution-final-cta {
+    padding: 70px 0;
+  }
+
+  .solution-feature-grid {
+    gap: 12px;
+  }
+
+  .solution-feature-card {
+    align-items: flex-start;
+    flex-direction: column;
+    min-height: 130px;
+    padding: 15px;
+  }
+
+  .solution-feature-card h3 {
+    font-size: 12px;
+  }
+
+  .solution-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .solution-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .solution-why-grid,
+  .solution-service-grid,
+  .solution-benefit-grid,
+  .solution-case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-why-card {
+    min-height: auto;
+    padding: 23px;
+  }
+
+  .solution-service-sections {
+    gap: 40px;
+  }
+
+  .solution-service-group-heading h3 {
+    font-size: 22px;
+  }
+
+  .solution-service-card {
+    min-height: 160px;
+  }
+
+  .solution-benefit-card {
+    min-height: 150px;
+  }
+
+  .solution-case-card {
+    min-height: 190px;
+  }
+
+  .solution-cta-content h2 {
+    font-size: 34px;
+  }
+
+  .solution-navigation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-navigation-next {
+    text-align: left;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 420px) {
+  .solution-container {
+    width: calc(100% - 30px);
+  }
+
+  .solution-breadcrumb .solution-container {
+    gap: 7px;
+    font-size: 11px;
+  }
+
+  .solution-hero-content h1 {
+    font-size: 33px;
+  }
+
+  .solution-number {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .solution-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .solution-why-card {
+    gap: 15px;
+  }
+
+  .solution-card-number {
+    font-size: 30px;
+  }
+
+  .solution-cta-content h2 {
+    font-size: 29px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .solution-details-page *,
+  .solution-details-page *::before,
+  .solution-details-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+
+
+
+
+
+/* ==========================================
+   PASSPro SOLUTION PAGES - VISUAL FIXES
+   ========================================== */
+
+/* Prevent unexpected horizontal gaps */
+.solution-details-page {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.solution-details-page *,
+.solution-details-page *::before,
+.solution-details-page *::after {
+  box-sizing: border-box;
+}
+
+/* Main content container */
+.solution-container {
+  width: min(90%, 1240px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.solution-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 650px;
+  padding: 100px 0 110px;
+  overflow: hidden;
+  background: #080f27;
+}
+
+.solution-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.78;
+}
+
+.solution-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 15, 39, 0.97) 0%,
+      rgba(8, 15, 39, 0.85) 42%,
+      rgba(8, 15, 39, 0.35) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 15, 39, 0.65),
+      transparent 45%
+    );
+}
+
+.solution-hero .solution-container {
+  position: relative;
+  z-index: 1;
+}
+
+.solution-hero-content {
+  width: 100%;
+  max-width: 760px;
+  color: #ffffff;
+}
+
+.solution-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ff805c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.solution-hero-content h1 {
+  max-width: 750px;
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: clamp(38px, 5.5vw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.solution-hero-content h2 {
+  max-width: 650px;
+  margin: 0 0 18px;
+  color: #ff805c;
+  font-size: clamp(19px, 2.4vw, 27px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.solution-hero-content p {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.solution-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.solution-hero-bottom {
+  position: absolute;
+  right: 5%;
+  bottom: 22px;
+  left: 5%;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ==========================================
+   BREADCRUMB
+   ========================================== */
+
+.solution-breadcrumb {
+  width: 100%;
+  padding: 17px 0;
+  background: #f5f7fc;
+}
+
+.solution-breadcrumb .solution-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.solution-breadcrumb a {
+  color: #111b46;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.solution-breadcrumb-current {
+  color: #f15a36;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   SECTION SPACING
+   ========================================== */
+
+.solution-features,
+.solution-why,
+.solution-services,
+.solution-benefits,
+.solution-case-studies {
+  width: 100%;
+  padding: 85px 0;
+}
+
+.solution-features {
+  background: #ffffff;
+}
+
+.solution-why,
+.solution-benefits {
+  background: #f5f7fc;
+}
+
+.solution-services,
+.solution-case-studies {
+  background: #ffffff;
+}
+
+/* Avoid unnecessary empty section space */
+.solution-feature-grid,
+.solution-why-grid,
+.solution-service-grid,
+.solution-benefit-grid,
+.solution-case-grid {
+  width: 100%;
+  margin-top: 35px;
+}
+
+/* ==========================================
+   FEATURE CARDS
+   ========================================== */
+
+.solution-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.solution-feature-card {
+  min-width: 0;
+  height: 100%;
+  padding: 28px 22px;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(17, 27, 70, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.solution-feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(17, 27, 70, 0.1);
+}
+
+/* ==========================================
+   WHY CHOOSE CARDS
+   ========================================== */
+
+.solution-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.solution-why-card {
+  min-width: 0;
+  height: 100%;
+  padding: 25px;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+/* ==========================================
+   SERVICE CARDS
+   ========================================== */
+
+.solution-service-sections {
+  display: grid;
+  gap: 45px;
+}
+
+.solution-service-group {
+  width: 100%;
+}
+
+.solution-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.solution-service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  min-height: 170px;
+  padding: 25px;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(17, 27, 70, 0.04);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.solution-service-card:hover {
+  transform: translateY(-5px);
+  border-color: #f15a36;
+}
+
+.solution-service-card p {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   BENEFIT CARDS
+   ========================================== */
+
+.solution-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.solution-benefit-card {
+  min-width: 0;
+  min-height: 150px;
+  padding: 25px;
+  border-radius: 14px;
+  background: #111b46;
+  color: #ffffff;
+}
+
+/* ==========================================
+   SUCCESS STORIES
+   ========================================== */
+
+.solution-case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.solution-case-card {
+  min-width: 0;
+  height: 100%;
+  padding: 28px;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(17, 27, 70, 0.05);
+}
+
+.solution-case-card p {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   FINAL CTA
+   ========================================== */
+
+.solution-final-cta {
+  width: 100%;
+  padding: 85px 0;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(241, 90, 54, 0.2),
+      transparent 35%
+    ),
+    #111b46;
+}
+
+.solution-cta-content {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: #ffffff;
+}
+
+.solution-cta-content h2 {
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.2;
+}
+
+.solution-cta-content p {
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.8;
+}
+
+/* ==========================================
+   PREVIOUS / NEXT NAVIGATION
+   ========================================== */
+
+.solution-navigation {
+  width: 100%;
+  padding: 35px 0;
+  background: #f5f7fc;
+}
+
+.solution-navigation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.solution-navigation-card {
+  min-width: 0;
+  padding: 25px;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #111b46;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.solution-navigation-card:hover {
+  transform: translateY(-4px);
+  border-color: #f15a36;
+}
+
+.solution-navigation-next {
+  text-align: right;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .solution-hero {
+    min-height: 600px;
+  }
+
+  .solution-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .solution-why-grid,
+  .solution-service-grid,
+  .solution-case-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .solution-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 600px) {
+  .solution-container {
+    width: 90%;
+  }
+
+  .solution-hero {
+    min-height: 620px;
+    padding: 85px 0 105px;
+  }
+
+  .solution-hero-image {
+    object-position: center;
+  }
+
+  .solution-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(8, 15, 39, 0.94),
+        rgba(8, 15, 39, 0.72)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(8, 15, 39, 0.6),
+        transparent
+      );
+  }
+
+  .solution-hero-content h1 {
+    font-size: clamp(34px, 10vw, 45px);
+  }
+
+  .solution-hero-content h2 {
+    font-size: 20px;
+  }
+
+  .solution-hero-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .solution-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .solution-hero-actions a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .solution-hero-bottom {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 9px;
+  }
+
+  .solution-features,
+  .solution-why,
+  .solution-services,
+  .solution-benefits,
+  .solution-case-studies {
+    padding: 55px 0;
+  }
+
+  .solution-feature-grid,
+  .solution-why-grid,
+  .solution-service-grid,
+  .solution-benefit-grid,
+  .solution-case-grid,
+  .solution-navigation-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .solution-feature-grid,
+  .solution-why-grid,
+  .solution-service-grid,
+  .solution-benefit-grid,
+  .solution-case-grid {
+    margin-top: 25px;
+  }
+
+  .solution-final-cta {
+    padding: 60px 0;
+  }
+
+  .solution-navigation-next {
+    text-align: left;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .solution-details-page *,
+  .solution-details-page *::before,
+  .solution-details-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+
+/* =====================================
+   PREMIUM DARK NAVY THEME
+===================================== */
+
+.solution-details-page {
+  background: #0b1535;
+  color: #f4f7ff;
+}
+
+/* Main content sections */
+.solution-details-page section:not(.solution-hero) {
+  background: linear-gradient(
+    135deg,
+    #101d42,
+    #16264d
+  );
+  color: #f4f7ff;
+}
+
+/* Section headings and paragraphs */
+.solution-details-page h2,
+.solution-details-page h3 {
+  color: #ffffff;
+}
+
+.solution-details-page p {
+  color: #c5d0e8;
+}
+
+/* Feature and content cards */
+.solution-details-page [class*="card"] {
+  background: #1b2b52;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Card hover effect */
+.solution-details-page [class*="card"]:hover {
+  transform: translateY(-5px);
+  border-color: #f15a36;
+  transition: 0.3s ease;
+}
+
+/* Links and highlighted text */
+.solution-details-page a {
+  color: #ff805c;
+}
+
+/* Final call-to-action */
+.solution-details-page .solution-final-cta {
+  background: linear-gradient(135deg, #f15a36, #c83b28);
+  color: #ffffff;
+}
+
+/* Breadcrumb */
+.solution-details-page .solution-breadcrumb {
+  color: #c5d0e8;
+}
+
+
+
+/* Remove the white breadcrumb background */
+.solution-details-page .solution-breadcrumb {
+  background: #101d42 !important;
+  color: #ffffff !important;
+  padding: 20px 5%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Breadcrumb links */
+.solution-details-page .solution-breadcrumb a {
+  color: #ff805c !important;
+  text-decoration: none;
+}
+
+/* Breadcrumb current page */
+.solution-details-page .solution-breadcrumb span {
+  color: #ffffff !important;
+}
+
+/* Prevent white background around the page */
+.solution-details-page {
+  background: #0b1535 !important;
+}
